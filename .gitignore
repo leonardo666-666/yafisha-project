@@ -1,0 +1,21 @@
+# Jupyter
+__pycache__/
+*.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# Данные
+*.csv
+*.xlsx
+*.pkl
+*.html
+
+# Окружение
+.env
+.venv/
+venv/
+env/
+
+# Системные
+.DS_Store
+Thumbs.db
+*.log
